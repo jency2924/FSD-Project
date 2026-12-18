@@ -20,12 +20,12 @@ This project aims to develop a centralized system that helps manage student cour
 
 4. Key Features
 
-Student Management - Store and manage student details.
-Course Management - Add, view, update, and manage courses.
-Learning Progress Tracking - Track completed and pending lessons.
-Progress Monitoring - Display student course completion progress.
-Course Enrollment - Manage students enrolled in different courses.
-Progress Reports - View student learning progress and course performance.
+**Student Management** - Store and manage student details.
+**Course Management** - Add, view, update, and manage courses.
+**Learning Progress Tracking** - Track completed and pending lessons.
+**Progress Monitoring** - Display student course completion progress.
+**Course Enrollment** - Manage students enrolled in different courses.
+**Progress Reports** - View student learning progress and course performance.
 
  5. Technology Stack
 
