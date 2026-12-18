@@ -35,7 +35,7 @@ The following technologies are planned for this project:
 - **Backend:** Python
 - **Database:** MySQL
 - **Development Environment:** Visual Studio Code
-- **Version Control:** Git and GitHub
+- **Version Control:** GitHub
 
 ## 6. Expected Outcome
 
